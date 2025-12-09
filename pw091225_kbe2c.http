@@ -1,0 +1,6 @@
+@pw091225_kbe2c_HostAddress = http://localhost:5261
+
+GET {{pw091225_kbe2c_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
