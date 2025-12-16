@@ -54,6 +54,9 @@ namespace pw091225_kbe2c.Migrations
                         .ValueGeneratedOnAdd()
                         .HasColumnType("uuid");
 
+                    b.Property<bool>("IsDone")
+                        .HasColumnType("boolean");
+
                     b.Property<Guid?>("TestId")
                         .HasColumnType("uuid");
 

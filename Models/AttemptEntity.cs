@@ -5,6 +5,7 @@ namespace pw091225_kbe2c;
 public class AttemptEntity 
 {
     public Guid Id { get; set; }
+    public bool IsDone { get; set; }
     public Guid? TestId { get; set; }
     public Guid? UserId { get; set; }
     public TestEntity? Test { get; set; }

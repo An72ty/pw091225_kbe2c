@@ -14,12 +14,13 @@ builder.Services.AddDbContext<PwDbContext>(options =>
 {
     options.UseNpgsql(builder.Configuration.GetConnectionString("DefaultConnection"));
 });
+builder.Services.AddTransient<IAttemptRepository, AttemptRepository>();
 builder.Services.AddAutoMapper(typeof(MappingProfile));
 builder.Services.AddMvc();
 
 
 var app = builder.Build();
-
+app.MapControllers();
 // Configure the HTTP request pipeline.
 if (app.Environment.IsDevelopment())
 {

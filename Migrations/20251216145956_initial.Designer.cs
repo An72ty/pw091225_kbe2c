@@ -12,7 +12,7 @@ using pw091225_kbe2c;
 namespace pw091225_kbe2c.Migrations
 {
     [DbContext(typeof(PwDbContext))]
-    [Migration("20251209162410_initial")]
+    [Migration("20251216145956_initial")]
     partial class initial
     {
         /// <inheritdoc />
@@ -56,6 +56,9 @@ namespace pw091225_kbe2c.Migrations
                     b.Property<Guid>("Id")
                         .ValueGeneratedOnAdd()
                         .HasColumnType("uuid");
+
+                    b.Property<bool>("IsDone")
+                        .HasColumnType("boolean");
 
                     b.Property<Guid?>("TestId")
                         .HasColumnType("uuid");
